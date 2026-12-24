@@ -1,6 +1,6 @@
-# Linking retraction reasons to individual papers
+# Linking recorded reasons to individual papers in mass retractions
 
-This review package accompanies *Recorded reasons vary within most mass retractions and accountability depends on linking them to individual papers*. It contains Python analysis code, a notebook, 45 tables and four figure datasets. The archived tables describe Retraction Watch records with retraction dates in 2000–2025.
+This review package contains Python analysis code, a notebook, 45 tables and four figure datasets. The archived tables describe Retraction Watch records with retraction dates in 2000–2025.
 
 ## Check the main findings offline
 
