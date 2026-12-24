@@ -1,0 +1,7 @@
+﻿sample,match,titles,days,works,distinct,shared
+All,jid + year + band,1,35,82,6,29
+Mass,jid + year + band,0,0,0,0,0
+All,jid + band,21,137,362,37,100
+Mass,jid + band,1,2,26,1,1
+All,jid + year,3,46,310,11,35
+Mass,jid + year,0,0,0,0,0

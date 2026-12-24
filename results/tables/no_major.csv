@@ -1,0 +1,7 @@
+﻿strategy,equal_training_titles,days,base,saved3,saved5
+Within batch,False,230,2389,71.66178317,85.85182085
+Within batch,True,230,2389,71.66178317,85.85182085
+Other journals,False,230,2389,11.84596065,21.43156132
+Other journals,True,230,2389,17.12013395,29.34282126
+Other prefixes,False,230,2389,11.46923399,21.68271243
+Other prefixes,True,230,2389,16.28296358,25.36626203

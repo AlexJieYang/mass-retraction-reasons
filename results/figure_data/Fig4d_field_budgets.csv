@@ -1,0 +1,10 @@
+﻿sample,strategy,saved3_pct,saved5_pct
+All batches,Within batch,78.77444589,91.81225554
+No 10.1155,Within batch,71.66178317,85.85182085
+Equal weight,Within batch,71.66178317,85.85182085
+All batches,Other journals,40.8083442,59.10039113
+No 10.1155,Other journals,11.84596065,21.43156132
+Equal weight,Other journals,17.12013395,29.34282126
+All batches,Other prefixes,4.589308996,8.800521512
+No 10.1155,Other prefixes,11.46923399,21.68271243
+Equal weight,Other prefixes,16.28296358,25.36626203

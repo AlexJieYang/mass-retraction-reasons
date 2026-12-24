@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+build/
+build-*/
+.mplconfig/
+.env
+.env.*
+*.zip
+*.parquet
+data/
+retraction_watch.csv
+.DS_Store

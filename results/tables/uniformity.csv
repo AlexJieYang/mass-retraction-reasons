@@ -1,0 +1,17 @@
+﻿scale,same,four_plus,strict,days,papers
+Mass,False,False,False,23,1271
+Mass,False,False,True,103,3104
+Mass,False,True,False,8,1211
+Mass,False,True,True,188,7811
+Mass,True,False,False,33,824
+Mass,True,False,True,56,1322
+Mass,True,True,False,3,92
+Mass,True,True,True,42,791
+Small,False,False,False,121,425
+Small,False,False,True,1110,3434
+Small,False,True,False,36,147
+Small,False,True,True,320,1184
+Small,True,False,False,297,912
+Small,True,False,True,666,1955
+Small,True,True,False,30,112
+Small,True,True,True,149,471

@@ -1,0 +1,111 @@
+﻿tag,issue,narrow,all,single,small,mass
+Author Unresponsive,False,False,2718,1073,834,811
+Bias Issues or Lack of Balance,True,True,66,49,17,0
+Breach of Policy by Author,True,False,276,168,97,11
+Cites Retracted Work,True,True,140,72,55,13
+Civil Proceedings,False,False,18,10,8,0
+Complaints about Author,False,False,54,27,13,14
+Complaints about Company/Institution,False,False,4,1,2,1
+Complaints about Third Party,False,False,8,6,1,1
+Compromised Peer Review,True,True,8527,560,1594,6373
+Computer-Aided Content or Computer-Generated Content,True,True,8253,142,673,7438
+Concerns/Issues about Animal Welfare,True,True,43,24,14,5
+Concerns/Issues about Article,True,False,862,214,308,340
+Concerns/Issues about Authorship/Affiliation,True,True,2247,763,498,986
+Concerns/Issues about Data,True,False,13013,2853,1964,8196
+Concerns/Issues about Human Subject Welfare,True,True,552,57,84,411
+Concerns/Issues about Image,True,True,2605,1650,801,154
+Concerns/Issues about Methods,True,True,135,55,49,31
+Concerns/Issues about Peer Review,True,True,10612,384,1521,8707
+Concerns/Issues about Referencing/Attributions,True,False,12320,679,1566,10075
+Concerns/Issues about Results and/or Conclusions,True,False,8558,896,1124,6538
+Concerns/Issues about Third Party Involvement,True,True,1646,137,155,1354
+Conflict of Interest,True,True,559,122,125,312
+Contamination of Cell Lines/Tissues,True,True,119,85,32,2
+Contamination of Materials,True,True,46,43,2,1
+Copyright Claims,True,True,335,298,37,0
+Criminal Proceedings,False,False,47,19,16,12
+Date of Article and/or Notice Unknown,False,False,0,0,0,0
+Doing the Right Thing,False,False,113,75,10,28
+Duplication of Content through Error by Journal/Publisher,True,True,452,384,47,21
+Duplication of Data,True,True,855,572,201,82
+Duplication of Text,True,True,323,245,63,15
+Duplication of/in Article,True,True,2141,1631,463,47
+Duplication of/in Image,True,True,4751,2857,1584,310
+Error by Journal/Publisher,True,True,679,237,69,373
+Error by Third Party,True,True,32,12,19,1
+Error in Analyses,True,True,1084,932,148,4
+Error in Cell Lines/Tissues,True,True,78,55,20,3
+Error in Data,True,True,1369,1073,217,79
+Error in Image,True,True,792,555,222,15
+Error in Materials,True,True,139,107,28,4
+Error in Methods,True,True,924,791,130,3
+Error in Results and/or Conclusions,True,True,993,864,127,2
+Error in Text,True,True,286,230,48,8
+Ethical Violations by Author,True,False,396,225,138,33
+Ethical Violations by Company/Institution/Third Party,True,True,28,11,7,10
+Euphemisms for Duplication,False,False,1748,1241,447,60
+Euphemisms for Misconduct,False,False,8,6,2,0
+Euphemisms for Plagiarism,False,False,1879,1491,306,82
+False/Forged Affiliation,True,True,120,71,41,8
+False/Forged Authorship,True,True,579,310,123,146
+Falsification/Fabrication of Data,True,True,999,523,324,152
+Falsification/Fabrication of Image,True,True,412,227,135,50
+Falsification/Fabrication of Results,True,True,82,49,33,0
+Hoax Paper,True,True,5,5,0,0
+Informed/Patient Consent - None/Withdrawn,True,True,1531,149,220,1162
+Investigation by Company/Institution,False,False,1954,1082,769,103
+Investigation by Journal/Publisher,False,False,23502,3812,4329,15361
+Investigation by ORI,False,False,176,132,42,2
+Investigation by Third Party,False,False,15835,2043,1863,11929
+Lack of Approval from Author,True,True,381,260,52,69
+Lack of Approval from Company/Institution,True,True,220,184,24,12
+Lack of Approval from Third Party,True,True,301,262,28,11
+Lack of IRB/IACUC Approval and/or Compliance,True,True,2395,450,387,1558
+Legal Reasons and/or Threats,False,False,64,55,9,0
+Manipulation of Data,True,True,17,12,5,0
+Manipulation of Images,True,True,1124,700,333,91
+Manipulation of Results,True,True,26,20,6,0
+Miscommunication with/by Author,True,True,69,57,12,0
+Miscommunication with/by Company/Institution,True,True,6,4,2,0
+Miscommunication with/by Journal/Publisher,True,True,13,11,2,0
+Miscommunication with/by Third Party,True,True,9,7,2,0
+Misconduct - Official Investigation(s) and/or Finding(s),False,False,914,434,409,71
+Misconduct by Author,True,True,1043,497,465,81
+Misconduct by Company/Institution,True,True,3,1,2,0
+Misconduct by Third Party,True,True,19,9,9,1
+No Further Action,False,False,6,2,4,0
+Nonpayment of Fees and/or Refusal to Pay,True,True,6,5,1,0
+Not Presented at Conference,True,True,28,4,9,15
+Notice - Lack of,False,False,40,37,3,0
+Notice - Limited or No Information,False,False,743,567,176,0
+Notice - Unable to Access via current resources,False,False,34,31,2,1
+Objections by Author(s),False,False,2981,1208,1087,686
+Objections by Company/Institution,False,False,21,21,0,0
+Objections by Third Party,False,False,544,327,159,58
+Original Data and/or Images not Provided and/or not Available,True,True,2032,1149,728,155
+Paper Mill,True,True,10586,776,1340,8470
+Plagiarism of Data,True,True,513,460,51,2
+Plagiarism of Image,True,True,710,518,146,46
+Plagiarism of Text,True,True,679,495,148,36
+Plagiarism of/in Article,True,True,1633,1303,253,77
+Publishing Ban,False,False,26,21,5,0
+Removed,False,False,982,537,213,232
+Results Not Reproducible,True,True,669,522,129,18
+Retract and Replace,False,False,522,281,202,39
+Rogue Editor,True,True,2629,232,865,1532
+Sabotage of Materials/Methods,True,True,0,0,0,0
+Salami Slicing,True,True,22,16,5,1
+Taken from Dissertation/Thesis,True,True,143,123,17,3
+Taken via Peer Review,True,True,16,14,2,0
+Taken via Translation,True,True,9,6,3,0
+Temporary Removal,False,False,43,7,32,4
+Transfer of Copyright and/or Ownership,True,True,2,1,0,1
+Unreliable Data,True,True,1970,1381,529,60
+Unreliable Image,True,True,216,134,76,6
+Unreliable Results and/or Conclusions,True,False,19545,3331,3495,12719
+Updated to Correction,False,False,6,3,1,2
+Updated to Retraction,False,False,14,5,5,4
+Upgrade/Update of Prior Notice(s),False,False,1951,694,548,709
+Withdrawn as Out of Date,False,False,329,35,227,67
+Withdrawn to Publish in Different Journal,False,False,11,9,2,0

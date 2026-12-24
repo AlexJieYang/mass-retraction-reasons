@@ -1,0 +1,5 @@
+numpy>=2.3,<3
+pandas>=3.0,<3.2
+pyarrow>=23
+matplotlib>=3.10.7,<3.12
+ipykernel>=7

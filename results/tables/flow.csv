@@ -1,0 +1,11 @@
+﻿criterion,removed,retained
+All RW retraction records,0,69380
+Journal-like source,13434,55946
+No multiple title or reinstatement flag,159,55787
+Usable identifier,2820,52967
+Unique work and PMID across years,60,52907
+Ordered dates,0,52907
+Notice year 2000–2025,3760,49147
+No unknown-date code,2567,46580
+Notice day other than first of month,5757,40823
+At least two works on title-date,15757,25066
