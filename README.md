@@ -49,7 +49,7 @@ The last command also writes `build/Figures.pdf`, separate PDF, SVG and PNG file
 
 ## Source records and scope
 
-The primary source is the [Retraction Watch Database distributed by Crossref](https://gitlab.com/crossref/retraction-watch-data). The study used the release dated 22 December 2026, retrieved 23 December 2026. The [live data](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/) change over time. With a local Crossref CSV, `python verify.py --rw-csv path/to/retraction_watch.csv` also checks the upstream count of retractions against 69,380. A matching count alone cannot identify a release.
+The primary source is the [Retraction Watch Database distributed by Crossref](https://gitlab.com/crossref/retraction-watch-data). The study used the [release dated 22 December 2026](https://gitlab.com/crossref/retraction-watch-data/-/blob/6b8c4dd25d8f588b5e7a77dc9938f9dc3afc408c/retraction_watch.csv), retrieved 23 December 2026. Select **Download** on that version of the file to obtain the corresponding CSV. The [live data](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/) change over time. With a local Crossref CSV, `python verify.py --rw-csv path/to/retraction_watch.csv` also checks the upstream count of retractions against 69,380. A matching count alone cannot identify a release.
 
 [OpenAlex](https://arxiv.org/abs/2205.01833) supported identifier matching. The two PubPeer-derived lists from [Richardson et al. (2025), Dataset S2](https://doi.org/10.1073/pnas.2420092122) enter a supplementary diagnostic. They do not define the main sample.
 
